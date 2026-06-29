@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Emma Tarot Card Reading Boca Raton — Accurate, spiritual tarot card readings, psychic tarot reader, love tarot, and online consultations in Boca Raton, FL." />
+  <meta name="keywords" content="Tarot Card Reading, Psychic Tarot Reader, Love Tarot Reading, Tarot Card Advisor, Psychic Reading, Tarot Card Consultation, Online Tarot Reading, Accurate Tarot Reading, Tarot Card Forecast, Spiritual Tarot Reading" />
+  <meta property="og:title" content="Emma Tarot Card Reading Boca Raton" />
+  <meta property="og:description" content="Accurate tarot card readings, love tarot, and psychic guidance in Boca Raton, FL." />
+  <meta property="og:url" content="https://www.tarothotlines.com" />
+  <title>Emma Tarot Card Reading Boca Raton | Psychic Tarot Reader | Love Tarot Reading</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:        #1a1120;
+      --deep:       #2b1b38;
+      --velvet:     #4a2060;
+      --gold:       #c9a84c;
+      --gold-light: #e8cc80;
+      --rose:       #9b4f72;
+      --mist:       #f5f0f8;
+      --white:      #ffffff;
+      --text-body:  #3d2b4a;
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body:    'Jost', system-ui, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-body);
+      background: var(--white);
+      line-height: 1.7;
+      font-weight: 300;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--deep);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.75rem 2rem;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.35);
+    }
+    nav .logo img { height: 52px; display: block; }
+    nav ul { list-style: none; display: flex; gap: 1.8rem; }
+    nav ul a {
+      color: var(--gold-light);
+      text-decoration: none;
+      font-family: var(--font-body);
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    nav ul a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold);
+      color: var(--ink) !important;
+      padding: 0.45rem 1.1rem;
+      border-radius: 2px;
+      font-weight: 500;
+    }
+    .nav-cta:hover { background: var(--gold-light) !important; color: var(--ink) !important; }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      background: linear-gradient(160deg, var(--ink) 0%, var(--deep) 55%, var(--velvet) 100%);
+      min-height: 92vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 3rem;
+      padding: 5rem 5vw 4rem;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 70% 40%, rgba(201,168,76,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    /* starfield dots */
+    .stars {
+      position: absolute; inset: 0; pointer-events: none;
+      background-image:
+        radial-gradient(1px 1px at 15% 20%, rgba(201,168,76,0.5) 0%, transparent 100%),
+        radial-gradient(1px 1px at 60% 10%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 80% 55%, rgba(201,168,76,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 35% 75%, rgba(255,255,255,0.2) 0%, transparent 100%),
+        radial-gradient(1px 1px at 90% 30%, rgba(201,168,76,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 5% 90%, rgba(255,255,255,0.15) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 48% 40%, rgba(255,255,255,0.2) 0%, transparent 100%);
+    }
+    .hero-text { position: relative; z-index: 2; }
+    .hero-eyebrow {
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 5vw, 4rem);
+      font-weight: 600;
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 1.4rem;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--gold-light);
+    }
+    .hero-sub {
+      font-size: 1rem;
+      color: rgba(245,240,248,0.78);
+      max-width: 460px;
+      margin-bottom: 2.2rem;
+      line-height: 1.8;
+    }
+    .btn-primary {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--ink);
+      text-decoration: none;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.85rem 2rem;
+      border-radius: 2px;
+      transition: background 0.2s, transform 0.15s;
+      margin-right: 1rem;
+    }
+    .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+    .btn-secondary {
+      display: inline-block;
+      border: 1px solid rgba(201,168,76,0.5);
+      color: var(--gold-light);
+      text-decoration: none;
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.84rem 1.8rem;
+      border-radius: 2px;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+    .hero-img {
+      position: relative; z-index: 2;
+      display: flex; justify-content: center; align-items: center;
+    }
+    .hero-img img {
+      width: 100%;
+      max-width: 460px;
+      border-radius: 4px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.6), 0 0 0 1px rgba(201,168,76,0.2);
+    }
+    /* gold frame accent */
+    .hero-img::before {
+      content: '';
+      position: absolute;
+      width: calc(100% - 40px); max-width: 460px;
+      height: calc(100% - 20px);
+      border: 1px solid rgba(201,168,76,0.35);
+      border-radius: 4px;
+      transform: translate(14px, 14px);
+    }
+
+    /* ── SECTIONS COMMON ── */
+    section { padding: 5rem 5vw; }
+    .section-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--rose);
+      margin-bottom: 0.6rem;
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+      font-weight: 600;
+      color: var(--deep);
+      line-height: 1.2;
+      margin-bottom: 1.2rem;
+    }
+    h2 em { font-style: italic; color: var(--velvet); }
+
+    /* ── ABOUT ── */
+    .about {
+      background: var(--mist);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .about-text p { margin-bottom: 1rem; color: var(--text-body); font-size: 0.97rem; }
+    .about-badges {
+      display: flex; flex-wrap: wrap; gap: 0.6rem;
+      margin-top: 1.5rem;
+    }
+    .badge {
+      background: var(--white);
+      border: 1px solid rgba(74,32,96,0.15);
+      border-radius: 2px;
+      padding: 0.35rem 0.85rem;
+      font-size: 0.78rem;
+      color: var(--velvet);
+      letter-spacing: 0.04em;
+    }
+
+    /* ── SERVICES ── */
+    .services { background: var(--white); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+    .service-card {
+      border: 1px solid rgba(74,32,96,0.12);
+      border-radius: 4px;
+      padding: 2rem 1.6rem;
+      transition: box-shadow 0.25s, border-color 0.25s;
+      position: relative;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--velvet), var(--gold));
+      border-radius: 4px 4px 0 0;
+      opacity: 0;
+      transition: opacity 0.25s;
+    }
+    .service-card:hover { box-shadow: 0 8px 32px rgba(74,32,96,0.1); border-color: rgba(74,32,96,0.25); }
+    .service-card:hover::before { opacity: 1; }
+    .service-icon { font-size: 1.8rem; margin-bottom: 1rem; }
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--deep);
+      margin-bottom: 0.6rem;
+    }
+    .service-card p { font-size: 0.9rem; color: var(--text-body); line-height: 1.7; }
+
+    /* ── WHY CHOOSE ── */
+    .why { background: linear-gradient(135deg, var(--deep) 0%, var(--velvet) 100%); }
+    .why .section-label { color: var(--gold-light); }
+    .why h2 { color: var(--white); }
+    .why h2 em { color: var(--gold-light); }
+    .why-lead { color: rgba(245,240,248,0.8); max-width: 600px; margin-bottom: 2.5rem; font-size: 0.97rem; }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+    }
+    .why-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 4px;
+      padding: 1.8rem 1.5rem;
+      transition: background 0.2s;
+    }
+    .why-card:hover { background: rgba(255,255,255,0.1); }
+    .why-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--gold-light);
+      margin-bottom: 0.6rem;
+    }
+    .why-card p { font-size: 0.88rem; color: rgba(245,240,248,0.75); line-height: 1.7; }
+
+    /* ── FAQ ── */
+    .faq { background: var(--mist); }
+    .faq-list { margin-top: 2.5rem; max-width: 780px; }
+    details {
+      border-bottom: 1px solid rgba(74,32,96,0.15);
+      padding: 1.2rem 0;
+    }
+    details:first-of-type { border-top: 1px solid rgba(74,32,96,0.15); }
+    summary {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--deep);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: '+';
+      color: var(--gold);
+      font-size: 1.4rem;
+      font-weight: 300;
+      flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+    details[open] summary::after { transform: rotate(45deg); }
+    details p {
+      padding-top: 0.8rem;
+      font-size: 0.93rem;
+      color: var(--text-body);
+      line-height: 1.75;
+    }
+
+    /* ── CONTACT ── */
+    .contact { background: var(--white); }
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.5rem;
+      align-items: start;
+    }
+    .contact-info h3 {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--deep);
+      margin-bottom: 1.5rem;
+    }
+    .contact-item {
+      display: flex; gap: 1rem; align-items: flex-start;
+      margin-bottom: 1.2rem;
+    }
+    .contact-icon {
+      width: 38px; height: 38px;
+      background: var(--velvet);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      font-size: 1rem;
+    }
+    .contact-item-text { font-size: 0.93rem; line-height: 1.6; }
+    .contact-item-text strong { display: block; color: var(--velvet); font-weight: 500; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.2rem; }
+    .contact-item-text a { color: var(--text-body); text-decoration: none; }
+    .contact-item-text a:hover { color: var(--velvet); }
+    .map-wrap { border-radius: 4px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.1); }
+    .map-wrap iframe { display: block; width: 100%; }
+
+    /* ── KEYWORDS ── */
+    .keywords-section {
+      background: var(--deep);
+      padding: 2.5rem 5vw;
+    }
+    .keywords-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(201,168,76,0.6);
+      margin-bottom: 1rem;
+    }
+    .keywords-list {
+      display: flex; flex-wrap: wrap; gap: 0.6rem;
+    }
+    .kw {
+      border: 1px solid rgba(201,168,76,0.25);
+      color: rgba(245,240,248,0.6);
+      padding: 0.3rem 0.9rem;
+      border-radius: 2px;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+    }
+    .kw a { color: inherit; text-decoration: none; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--ink);
+      padding: 1.5rem 5vw;
+      text-align: center;
+      font-size: 0.8rem;
+      color: rgba(245,240,248,0.4);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      nav ul { display: none; }
+      .hero, .about, .contact-wrap { grid-template-columns: 1fr; }
+      .hero { padding: 3rem 1.2rem 2.5rem; min-height: auto; }
+      .hero-img { order: -1; }
+      .hero-img::before { display: none; }
+      .hero-img img { max-width: 280px; }
+      section { padding: 3.5rem 1.2rem; }
+      .about { padding: 3.5rem 1.2rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">
+      <a href="#home">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcFslPAUGq1csYnluHDefzQejNpcd5KS54BrrTMzg1dyx5rVJSUD6iWnJgbXTysQGO082Bq7nwGKKjjx6k0129VsDVc709w7hJcwcATNf0fflpTKcdXJekYgZ4X6XzvdZd2TBVagKgRWJyfGAciMUr9RSBw99SOFsb0EVqkZ3o69QX7esHfo-T8LvuP0_8/w295-h151/Tarot%20Card%20Reading.jpg" alt="Emma Tarot Card Reading Boca Raton" />
+      </a>
+    </div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Emma</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact" class="nav-cta">Book a Reading</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="stars"></div>
+    <div class="hero-text">
+      <p class="hero-eyebrow">Boca Raton, Florida · Trusted Psychic Tarot Reader</p>
+      <h1>Clarity Through Every<br /><em>Tarot Card Reading</em></h1>
+      <p class="hero-sub">Emma offers accurate, compassionate tarot card readings in Boca Raton — revealing the guidance hidden within every card to help you navigate love, life, and your path forward.</p>
+      <a href="tel:5615761480" class="btn-primary">Call 561-576-1480</a>
+      <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" class="btn-secondary">Visit Website</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitwQmmuQar7Lv7OZm-B5Wj6EzlIhUY6IeSjte_8-4ex5wCvTbO9n80xXDHSGeCovmeaFxWXgHuE4KU4DuMJJIshRfsfwlZFLxs0lW_e1SYNoN5t_3qsIc1XQVD_uVMX-mz8v4tQqM0YkEI6ElnyDPaXl_7gNxPVwr7i2QNbHHibV8PZN2IaajrQc4wrRvp/s320/Tarot%20Card%20Advisor.jpg" alt="Tarot Card Advisor Emma Boca Raton" />
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-text">
+      <p class="section-label">About Emma</p>
+      <h2>A Spiritual Guide <em>You Can Trust</em></h2>
+      <p>Emma <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">Tarot Card Reading</a> Boca Raton is a trusted name in psychic and spiritual guidance across South Florida. With years of dedicated practice in the ancient art of tarot, Emma brings warmth, honesty, and deep intuition to every reading — helping clients uncover the answers they seek.</p>
+      <p>Whether you are navigating a crossroads in love, seeking clarity about your career, or looking for spiritual reassurance, Emma's <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">tarot card readings</a> illuminate the unseen forces shaping your life with precision and compassion.</p>
+      <p>Conveniently located in Boca Raton and available online, Emma serves clients near and far who are searching for an accurate, meaningful <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">tarot card reading</a> experience.</p>
+      <div class="about-badges">
+        <span class="badge">Accurate Readings</span>
+        <span class="badge">Compassionate Guidance</span>
+        <span class="badge">In-Person & Online</span>
+        <span class="badge">Boca Raton, FL</span>
+        <span class="badge">Love & Life Tarot</span>
+      </div>
+    </div>
+    <div>
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitwQmmuQar7Lv7OZm-B5Wj6EzlIhUY6IeSjte_8-4ex5wCvTbO9n80xXDHSGeCovmeaFxWXgHuE4KU4DuMJJIshRfsfwlZFLxs0lW_e1SYNoN5t_3qsIc1XQVD_uVMX-mz8v4tQqM0YkEI6ElnyDPaXl_7gNxPVwr7i2QNbHHibV8PZN2IaajrQc4wrRvp/s320/Tarot%20Card%20Advisor.jpg" alt="Tarot Card Reading Boca Raton" style="width:100%;border-radius:4px;box-shadow:0 8px 32px rgba(74,32,96,0.15);" />
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <p class="section-label">What We Offer</p>
+    <h2>Our <em>Tarot Card Reading</em> Services</h2>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">🔮</div>
+        <h3>Tarot Card Reading</h3>
+        <p>A comprehensive <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">tarot card reading</a> covering all areas of your life — career, relationships, finances, and personal growth. Emma draws on powerful spreads to deliver messages that are clear, honest, and deeply meaningful.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🌹</div>
+        <h3>Love Tarot Reading</h3>
+        <p>Are you wondering about your relationship, searching for your soulmate, or healing from heartbreak? Emma's <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">love tarot reading</a> reveals the emotional currents in your romantic life and guides you toward a fulfilling connection.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">✨</div>
+        <h3>Psychic Tarot Reader</h3>
+        <p>Combining psychic intuition with tarot wisdom, Emma goes beyond the cards to deliver insights drawn directly from your energy — offering a deeply personal reading that addresses the questions at the heart of your journey. As a trusted <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">psychic tarot reader</a>, Emma connects with your energy on a level few can match.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🌐</div>
+        <h3>Online Tarot Reading</h3>
+        <p>Distance is no barrier to clarity. Emma offers live <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">online tarot card readings</a> via phone and digital platforms, bringing the same depth and accuracy you would experience in person — right to you, wherever you are.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🃏</div>
+        <h3>Tarot Card Consultation</h3>
+        <p>Ideal for anyone facing a major decision or crossroads, Emma's <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">tarot card consultation</a> sessions are focused, structured conversations guided by the cards — helping you weigh your options and move forward with confidence.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🌙</div>
+        <h3>Spiritual Tarot Reading</h3>
+        <p>For those seeking deeper spiritual alignment, this <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">spiritual tarot reading</a> explores your soul's purpose, your connection to higher energies, and the spiritual forces supporting your growth — offering peace, perspective, and profound awareness.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📅</div>
+        <h3>Tarot Card Forecast</h3>
+        <p>Curious about what lies ahead? Emma's <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">tarot card forecast</a> maps the energies shaping the days, months, or year in front of you — so you can prepare wisely, seize opportunities, and navigate challenges before they arrive.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🔯</div>
+        <h3>Psychic Reading</h3>
+        <p>Emma's <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">psychic readings</a> tap into the intuitive realm beyond the cards — reading your aura and energy field to provide guidance on any area of life where you seek clarity, direction, or spiritual reassurance.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE -->
+  <section class="why" id="why">
+    <p class="section-label">Why Choose Us</p>
+    <h2>Reliable <em>Emma Tarot Card Reading</em><br />Boca Raton</h2>
+    <p class="why-lead">When you seek a <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--gold-light);font-weight:500;text-decoration:underline;text-underline-offset:3px;">tarot card reading</a>, you deserve more than generic interpretations. Emma brings genuine psychic sensitivity, years of dedicated practice, and an unwavering commitment to delivering readings that truly serve your highest good.</p>
+    <div class="why-grid">
+
+      <div class="why-card">
+        <h3>Proven Accuracy</h3>
+        <p>Emma's <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--gold-light);font-weight:500;text-decoration:underline;text-underline-offset:3px;">tarot card readings</a> are trusted by clients throughout Boca Raton and South Florida for their remarkable precision. Her insights consistently reflect what is truly unfolding in clients' lives — not vague predictions, but specific, actionable guidance.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>Compassionate Approach</h3>
+        <p>Every reading is conducted with deep respect for your feelings and circumstances. Emma creates a warm, non-judgmental space where you feel heard, supported, and empowered — never alarmed or misled.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>Decades of Spiritual Practice</h3>
+        <p>Emma's mastery of tarot is built on years of study, intuitive development, and thousands of readings. Her depth of knowledge across tarot traditions ensures that your reading draws on a rich, reliable foundation of spiritual wisdom.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>Flexible & Accessible</h3>
+        <p>Whether you prefer to visit in person at the Boca Raton studio or connect through an <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--gold-light);font-weight:500;text-decoration:underline;text-underline-offset:3px;">online tarot card reading</a> from the comfort of your home, Emma accommodates your schedule and location without compromising quality.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>Confidential & Trusted</h3>
+        <p>Your personal information and the details shared during a <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--gold-light);font-weight:500;text-decoration:underline;text-underline-offset:3px;">tarot card consultation</a> are held in complete confidence. Emma's clients return again and again because they trust not only her gift, but her integrity.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>Locally Rooted in Boca Raton</h3>
+        <p>As a beloved fixture of the Boca Raton community, Emma understands the lives and landscapes of South Florida clients — making her readings feel grounded, relevant, and deeply connected to your real-world experience.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <p class="section-label">Common Questions</p>
+    <h2>Frequently Asked <em>Questions</em></h2>
+    <div class="faq-list">
+
+      <details>
+        <summary>What can I expect from a Tarot Card Reading with Emma?</summary>
+        <p>During a <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">tarot card reading</a> session, Emma will focus on your specific questions or life areas — love, career, relationships, finances, or spiritual growth. She lays out cards using traditional and intuitive spreads, interpreting the imagery and symbolism in a way that is clear and personally meaningful to you. Sessions are conversational and supportive, and you are encouraged to ask follow-up questions throughout.</p>
+      </details>
+
+      <details>
+        <summary>How accurate are Psychic Tarot Reader sessions with Emma?</summary>
+        <p>Emma's clients consistently remark on the accuracy and depth of her <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">tarot card readings</a>. Her approach combines traditional card interpretations with genuine <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">psychic intuition</a>, which allows her to pick up on nuances specific to your situation. While no reader can guarantee absolute outcomes — the future is always shaped by free will — Emma's readings offer the clearest possible picture of the energies at play in your life.</p>
+      </details>
+
+      <details>
+        <summary>Can I get a Love Tarot Reading if I am not in a relationship?</summary>
+        <p>Absolutely. A <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">love tarot reading</a> is just as valuable for someone who is single as it is for someone in a relationship. Emma can reveal what energy you are currently putting out in your romantic life, what patterns may be blocking love from entering, what qualities to look for in a partner, and when and how a meaningful connection may be coming your way.</p>
+      </details>
+
+      <details>
+        <summary>Is an Online Tarot Reading as effective as an in-person session?</summary>
+        <p>Yes. Energy and intuition are not limited by physical distance, and many clients find <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">online tarot card readings</a> equally — or even more — insightful than in-person visits. Emma conducts online sessions via phone with the same level of focus, care, and accuracy that she brings to every in-person reading at her Boca Raton studio.</p>
+      </details>
+
+      <details>
+        <summary>How do I prepare for a Tarot Card Consultation with Emma?</summary>
+        <p>The best preparation is to arrive with an open mind and a general sense of what areas of your life you would like to explore. You do not need to have specific questions prepared — Emma can read freely — but if you have particular concerns about love, career, or life direction, holding those thoughts in mind as you begin the <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:var(--velvet);font-weight:500;text-decoration:underline;text-underline-offset:3px;">tarot card consultation</a> helps focus the reading's energy. Most importantly, trust the process and be ready to receive honest guidance.</p>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <p class="section-label">Get in Touch</p>
+    <h2>Contact <em>Information</em></h2>
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <h3>Emma Tarot Card Reading Boca Raton</h3>
+
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-item-text">
+            <strong>Address</strong>
+            <a href="https://www.google.com/maps?cid=3226478918472586507" target="_blank" rel="noopener">
+              2000 NW 24th St #5<br />Boca Raton, FL 33431
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div class="contact-item-text">
+            <strong>Phone</strong>
+            <a href="tel:5615761480">561-576-1480</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">🌐</div>
+          <div class="contact-item-text">
+            <strong>Website</strong>
+            <a href="https://www.tarothotlines.com" target="_blank" rel="noopener">www.tarothotlines.com</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">🗺️</div>
+          <div class="contact-item-text">
+            <strong>Google Maps</strong>
+            <a href="https://www.google.com/maps?cid=3226478918472586507" target="_blank" rel="noopener">View on Google Maps</a>
+          </div>
+        </div>
+
+        <div style="margin-top:2rem;">
+          <a href="tel:5615761480" class="btn-primary" style="margin-right:0.8rem;">Call Now</a>
+          <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" class="btn-secondary">Book Online</a>
+        </div>
+      </div>
+
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3313.9941866300533!2d-80.1242163!3d26.370328400000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d91f7541372411%3A0x2cc6c17b52d8550b!2sEmma%20Tarot%20Card%20Reading%20Boca%20Raton!5e1!3m2!1sen!2s!4v1782710455538!5m2!1sen!2s" width="600" height="420" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED KEYWORDS -->
+  <div class="keywords-section">
+    <p class="keywords-label">Related Searches</p>
+    <div class="keywords-list">
+      <span class="kw"><a href="https://www.tarothotlines.com">Tarot Card Reading</a></span>
+      <span class="kw"><a href="https://www.tarothotlines.com">Psychic Tarot Reader</a></span>
+      <span class="kw"><a href="https://www.tarothotlines.com">Love Tarot Reading</a></span>
+      <span class="kw"><a href="https://www.tarothotlines.com">Tarot Card Advisor</a></span>
+      <span class="kw"><a href="https://www.tarothotlines.com">Psychic Reading</a></span>
+      <span class="kw"><a href="https://www.tarothotlines.com">Tarot Card Consultation</a></span>
+      <span class="kw"><a href="https://www.tarothotlines.com">Online Tarot Reading</a></span>
+      <span class="kw"><a href="https://www.tarothotlines.com">Accurate Tarot Reading</a></span>
+      <span class="kw"><a href="https://www.tarothotlines.com">Tarot Card Forecast</a></span>
+      <span class="kw"><a href="https://www.tarothotlines.com">Spiritual Tarot Reading</a></span>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© Emma Tarot Card Reading Boca Raton — 2000 NW 24th St #5, Boca Raton, FL 33431 · <a href="tel:5615761480" style="color:inherit;">561-576-1480</a> · <a href="https://www.tarothotlines.com" target="_blank" rel="noopener" style="color:inherit;">tarothotlines.com</a></p>
+  </footer>
+
+</body>
+</html>
